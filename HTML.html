@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <link rel="stylesheet" href="style.css"> </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPal Clone - Phishing</title>
+    <!-- STEP 1 LINK: This pulls in the design -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><script src="script.js"></script>>
+    <div class="paypal-container">
+        <div class="logo-area">
+            <h1 class="paypal-logo-text">PayPal</h1>
+        </div>
+
+        <!-- ====================================== -->
+        <!-- STEP 1: Initial Login Form (Email/Pass) -->
+        <!-- ====================================== -->
+        <form id="stepOneForm" class="login-form">
+            <div class="input-group">
+                <input type="email" id="loginEmail" placeholder="Email or phone number" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="loginPassword" placeholder="Password" required>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="btn-login">Log In</button>
+            </div>
+            <div class="links">
+                <a href="#">Forgot password?</a>
+            </div>
+        </form>
+
+        <!-- ====================================== -->
+        <!-- STEP 2: Secondary Auth Form (Phone/OTP) -->
+        <!-- ====================================== -->
+        <!-- We start this one hidden using inline style -->
+        <form id="stepTwoForm" class="login-form" style="display: none;">
+            <h2>Verify Identity</h2>
+            <div class="input-group">
+                <input type="text" id="phoneInput" placeholder="Phone Number / Security Answer" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="otpInput" placeholder="One-Time Password (OTP)" required>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="btn-login">Verify &amp; Continue</button>
+            </div>
+        </form>
+
+        <div class="signup-prompt">
+            New to PayPal? <a href="#">Sign up</a>
+        </div>
+    </div>
+
+    <!-- STEP 3 SCRIPT: This handles the logic -->
+    <script src="script.js"></script>
+</body>
+</html>

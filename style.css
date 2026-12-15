@@ -1,0 +1,95 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.paypal-container {
+    background: white;
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.paypal-logo-text {
+    color: #000000; /* BLACK */
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.input-group {
+    position: relative;
+}
+
+#loginEmail, #loginPassword, #phoneInput, #otpInput {
+    width: 100%;
+    padding: 15px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#loginEmail:focus, #loginPassword:focus, #phoneInput:focus, #otpInput:focus {
+    border-color: #000000;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.3);
+    outline: none;
+}
+
+.form-actions {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background-color: #000000; /* BLACK */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #333333; /* DARKER BLACK ON HOVER */
+}
+
+.links {
+    text-align: right;
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+.links a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.signup-prompt {
+    margin-top: 30px;
+    font-size: 0.95em;
+}
+
+.signup-prompt a {
+    color: #000000;
+    text-decoration: underline;
+}
